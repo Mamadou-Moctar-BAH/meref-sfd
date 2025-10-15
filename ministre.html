@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ministre · MEREF-SFD</title>
+  <link rel="icon" href="assets/logo.jpg" type="image/jpg">
+  <link rel="stylesheet" href="ministre.css"/>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <meta name="description" content="Site vitrine — MEREF-SFD"/>
+</head>
+<body>
+
+  <header class="site-header">
+  <div class="container">
+    <nav class="navbar" aria-label="Navigation principale">
+      <a class="logo text-decoration-none" href="index.html" aria-label="MEREF-SFD">
+        <img src="./assets/logo.jpg" alt="Logo MEREF-SFD" width="40" height="40" loading="lazy" />
+        <span class="logo-title">MEREF-SFD</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+        ☰ <span class="sr-only">Ouvrir le menu</span>
+      </button>
+
+      <div id="primary-nav" class="nav-links">
+        <a href="index.html" class="active" aria-current="page">ACCEUIL</a>
+
+        <div class="dropdown">
+  <a class="dropdown-toggle" href="#" id="aproposMenu"
+     role="button"
+     data-bs-toggle="dropdown"
+     data-bs-auto-close="outside"
+     aria-expanded="false" aria-haspopup="true">
+    A PROPOS
+  </a>
+
+  <ul class="dropdown-menu" aria-labelledby="aproposMenu">
+    <li><a class="dropdown-item" href="presentation.html">PRESENTATION</a></li>
+    <li><a class="dropdown-item" href="service.html">SERVICE</a></li>
+
+    <!-- Sous-menu GALERIE -->
+    <li class="dropend">
+      <a class="dropdown-item dropdown-toggle" href="#"
+         id="galerieSubmenu" role="button"
+         data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">
+        GALERIE
+      </a>
+      <ul class="dropdown-menu" aria-labelledby="galerieSubmenu">
+        <!-- (optionnel) lien vers la page générale -->
+        <li><a class="dropdown-item" href="photo.html">PHOTO</a></li>
+        <li><a class="dropdown-item" href="video.html">VIDEO</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+        <div class="dropdown">
+          <a class="dropdown-toggle" href="espace-sfd.html" id="espaceMenu"
+             data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">
+            ESPACE&nbsp;SFD
+          </a>
+
+          <ul class="dropdown-menu" aria-labelledby="espaceMenu">
+            <li><a class="dropdown-item" href="cartographie.html">CARTOGRAPHIE</a></li>
+            <li><a class="dropdown-item" href="repertoire.html">REPERTOIRE&nbsp;SFD</a></li>
+          </ul>
+        </div>
+        <!-- <a href="projets.html">PROJECT</a> -->
+        <a href="actualites.html">ACTUALITES&nbsp;&amp;&nbsp;PUBLICATIONS</a>
+        <a href="ministre.html">SUIVRE LE MINISTRE</a>
+        <a href="contact.html">CONTACT</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<br/>
+
+<div class="container-fluid p-0">
+    <!-- Conteneur responsive pour l'iframe -->
+    <div class="iframe-container">
+        <iframe src="https://www.micmali.ml/" title="MIC Mali"></iframe>
+    </div>
+</div>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>MEREF‑SFD</h4>
+        <p class="big">" <b>Réussir le pari de l'inclusion financière au Mali "</b></p>
+        <!-- Section réseaux sociaux -->
+    <div class="social-icons">
+      <!-- <p>Suivez-nous sur</p> -->
+      <a href="https://www.facebook.com/profile.php?id=61581661842746" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/MerefS63761" target="_blank" class="social-icon"><i class="fab fa-x"></i></a>
+      <a href="https://www.linkedin.com/in/meref-sfd-3b14a938a/" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+      </div>
+      
+      <div>
+        <h4>Liens</h4>
+        <p class="small"><a href="index.html">Acceuil</a><br/>
+        <a href="presentation.html">Présentation</a><br/>
+        <a href="actualites.html">Actualités et Publications</a><br/>
+        <a href="contact.html">Contact</a></p>
+      </div>
+      <div>
+        <h4>Contacts</h4>
+        <p class="small">Adresse&nbsp;: Niamakoro cité Unicef,  Rue 58 <br/> BPE 1317, Bamako-Mali <br/> Tél&nbsp;: +223 20 20 66 68 <br/> Email&nbsp;: merefsfd19@gmail.com</p>
+      </div>
+    </div>
+    
+    <hr class="sep"/>
+    <p class="small">© MEREF‑SFD • Tous droits réservés</p>
+  </div>
+</footer>
+
+
+<!-- Lien vers FontAwesome pour les icônes -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<!-- Bootstrap JS (pour les composants éventuels) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+<!-- Ton script -->
+<script src="ministre.js"></script>
+</body>
+</html>
